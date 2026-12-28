@@ -6,6 +6,7 @@
     content="width=device-width, initial-scale=1">
   <title>Products | North Star Bakery</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -24,6 +25,20 @@
     <h1>Our baked goods</h1>
     <p>Our sample menu includes handmade favorites.
       Prices are estimates; contact us for availability.</p>
+    <section class="wide" id="favorites-panel">
+      <h2>Your bakery favorites</h2>
+      <p>Save products you might want to preorder. Your favorites stay on this browser.</p>
+      <div id="favorite-options" class="favorite-options"></div>
+      <div class="favorites-summary">
+        <h3 id="favorite-count">Saved favorites (0)</h3>
+        <p id="favorite-empty">No favorites selected yet.</p>
+        <ul id="favorite-list"></ul>
+        <a id="favorite-preorder" class="button" href="contact.html?favorites=1"
+          hidden>Use favorites in a preorder</a>
+        <p id="favorite-status" class="feedback" role="status"></p>
+      </div>
+      <noscript>Enable JavaScript to save favorites. You can still contact us to request a preorder.</noscript>
+    </section>
     <section class="wide">
       <h2>Breads</h2>
       <div class="bread-layout">
